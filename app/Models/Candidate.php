@@ -6,6 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+/**
+ * @property string|null $phone
+ * @property int|null $company_id
+ */
 class Candidate extends Model
 {
     protected $fillable = [
@@ -73,5 +77,11 @@ class Candidate extends Model
     public function documents(): HasMany
     {
         return $this->hasMany(CandidateDocument::class);
+    }
+
+    /** @return HasMany<OnboardingChecklist, $this> */
+    public function onboardingChecklists(): HasMany
+    {
+        return $this->hasMany(OnboardingChecklist::class);
     }
 }

@@ -5,6 +5,10 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
+/**
+ * @property int|null $company_id
+ * @property int|null $candidate_id
+ */
 class OfferLetter extends Model
 {
     protected $fillable = [
@@ -58,5 +62,17 @@ class OfferLetter extends Model
             EmployeeSalaryStructure::class,
             'salary_structure_id'
         );
+    }
+
+    /** @return BelongsTo<Candidate, $this> */
+    public function candidate(): BelongsTo
+    {
+        return $this->belongsTo(Candidate::class);
+    }
+
+    /** @return BelongsTo<Company, $this> */
+    public function company(): BelongsTo
+    {
+        return $this->belongsTo(Company::class);
     }
 }

@@ -254,14 +254,16 @@ Route::middleware(['auth', 'verified', 'active'])->group(function () {
         ->name('company-signature.update');
 
     Route::get('/company-signature/preview', function () {
-        $company = Company::findOrFail(auth()->user()->company_id);
+        $company = Company::findOrFail(Illuminate\Support\Facades\Auth::user()->company_id);
 
         $path = $company->signatory_signature_path;
 
         abort_unless($path, 404);
-        abort_unless(Storage::disk('local')->exists($path), 404);
 
-        return Storage::disk('local')->response($path);
+        $disk = Storage::disk('local');
+        abort_unless($disk->exists($path), 404);
+
+        return response()->file($disk->path($path));
     })->middleware('owner')->name('company-signature.preview');
 
     /*

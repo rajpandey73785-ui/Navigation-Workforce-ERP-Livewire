@@ -235,12 +235,6 @@ parameters:
 			path: app/Http/Controllers/EmployeeSalaryStructureController.php
 
 		-
-			message: '#^Access to an undefined property App\\Models\\Employee\:\:\$company_id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: app/Http/Controllers/OfferLetterController.php
-
-		-
 			message: '#^Access to an undefined property App\\Models\\EmployeeSalaryStructure\:\:\$company_id\.$#'
 			identifier: property.notFound
 			count: 1
@@ -280,12 +274,6 @@ parameters:
 			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$site_name\.$#'
 			identifier: property.notFound
 			count: 1
-			path: app/Http/Controllers/OfferLetterController.php
-
-		-
-			message: '#^Access to an undefined property App\\Models\\OfferLetter\:\:\$company_id\.$#'
-			identifier: property.notFound
-			count: 2
 			path: app/Http/Controllers/OfferLetterController.php
 
 		-
