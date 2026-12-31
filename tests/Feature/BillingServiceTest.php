@@ -56,6 +56,8 @@ function makeBillingFixture(string $stateCode = 'MH', string $poValue = '100000.
     $clientId = insertModelRow('clients', [
         'company_id' => $company->id,
         'company_name' => 'Client '.$uid,
+        'contact_person' => 'Accounts Team',
+        'mobile' => '9876543210',
         'client_name' => 'Client '.$uid,
         'name' => 'Client '.$uid,
         'slug' => 'client-'.$uid,
@@ -73,6 +75,7 @@ function makeBillingFixture(string $stateCode = 'MH', string $poValue = '100000.
         'title' => 'Staffing Contract',
         'state_code' => $stateCode,
         'po_number' => 'PO-'.$uid,
+        'effective_from' => '2026-01-01',
         'po_value' => $poValue,
         'consumed_value' => $consumed,
         'billing_cycle' => 'monthly',

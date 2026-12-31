@@ -13,7 +13,13 @@ use App\Http\Controllers\OfferLetterExportController;
 use App\Http\Controllers\PayoutController;
 use App\Http\Controllers\PayrollController;
 use App\Http\Controllers\SalaryTemplateController;
+use App\Livewire\Billing\BillingConsole;
+use App\Livewire\Clients\ContractManager;
+use App\Livewire\Offers\OfferApprovalQueue;
+use App\Livewire\Onboarding\ChecklistBoard;
+use App\Models\ClientInvoice;
 use App\Models\Company;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Storage;
 
@@ -254,7 +260,7 @@ Route::middleware(['auth', 'verified', 'active'])->group(function () {
         ->name('company-signature.update');
 
     Route::get('/company-signature/preview', function () {
-        $company = Company::findOrFail(Illuminate\Support\Facades\Auth::user()->company_id);
+        $company = Company::findOrFail(Auth::user()->company_id);
 
         $path = $company->signatory_signature_path;
 
@@ -300,3 +306,24 @@ Route::middleware(['auth', 'verified', 'active'])->group(function () {
 */
 
 require __DIR__.'/settings.php';
+
+Route::middleware(['auth', 'verified'])->group(function (): void {
+    Route::get('/invoices/{invoice}/print', function (ClientInvoice $invoice) {
+        $companyId = auth()->user()?->companyId();
+
+        abort_unless($companyId !== null && (int) $invoice->company_id === (int) $companyId, 403);
+
+        $invoice->loadMissing(['contract', 'company']);
+
+        return view('billing.invoice-print', [
+            'invoice' => $invoice,
+        ]);
+    })->name('invoices.print');
+});
+
+Route::middleware(['auth', 'verified'])->group(function (): void {
+    Route::get('/contracts', ContractManager::class)->name('contracts.index');
+    Route::get('/onboarding-checklists', ChecklistBoard::class)->name('onboarding.checklists');
+    Route::get('/offer-approvals', OfferApprovalQueue::class)->name('offers.approvals');
+    Route::get('/billing', BillingConsole::class)->name('billing.console');
+});
