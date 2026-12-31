@@ -1,0 +1,1003 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method App\\Http\\Controllers\\AttendanceController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/AttendanceController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\AttendanceController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/AttendanceController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\AttendanceController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/AttendanceController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\AttendanceController\:\:summary\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/AttendanceController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ClientController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/ClientController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ClientController\:\:edit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/ClientController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ClientController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/ClientController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ClientController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/ClientController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\ClientController\:\:update\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/ClientController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Company\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Company\>\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Company\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Company\>\:\:\$signatory_signature_path\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Call to an undefined method App\\Models\\Company\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Company\>\:\:update\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\CompanySignatureController\:\:edit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\CompanySignatureController\:\:update\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/CompanySignatureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/DashboardController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$module\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$permission\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeAccessController\:\:createAccount\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeAccessController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeAccessController\:\:syncPermissions\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeAccessController\:\:updateStatus\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Property App\\Http\\Controllers\\EmployeeAccessController\:\:\$modules type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/EmployeeAccessController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeController\:\:edit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeController\:\:update\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Parameter \#1 \$string of function str_pad expects string, int\<0, max\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/EmployeeController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\EmployeeSalaryStructure\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Call to an undefined method App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:save\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeSalaryStructureController\:\:history\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeSalaryStructureController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\EmployeeSalaryStructureController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Parameter \#1 \$view of function view expects view\-string\|null, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/EmployeeSalaryStructureController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\EmployeeSalaryStructure\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$client_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$department\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$designation\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 4
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$site_name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\OfferLetter\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$annual_ctc\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$basic_salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$bonus\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$conveyance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$effective_from\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employee_esi\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employee_pf\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employer_esi\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employer_pf\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$gross_salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$hra\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$monthly_ctc\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$net_salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$other_allowance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$special_allowance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Call to an undefined method App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:save\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:download\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:reference\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:salaryStructures\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:show\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterController\:\:updateStatus\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Parameter \#1 \$boolean of function abort_unless expects bool, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: argument.unresolvableType
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Return type of call to method Illuminate\\Database\\Eloquent\\Collection\<int,Illuminate\\Database\\Eloquent\\Model\>\:\:map\(\) contains unresolvable type\.$#'
+			identifier: method.unresolvableReturnType
+			count: 1
+			path: app/Http/Controllers/OfferLetterController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$annual_ctc\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$basic_salary\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$bonus\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$company_name\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$conveyance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$email\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employee_esi\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employee_id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employee_pf\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employer_esi\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$employer_pf\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$gross_salary\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$hra\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$mobile\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$monthly_ctc\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$net_salary\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$other_allowance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$other_deduction\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$special_allowance\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterExportController\:\:bulk\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\OfferLetterExportController\:\:individual\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method Maatwebsite\\Excel\\Concerns\\Export@anonymous/app/Http/Controllers/OfferLetterExportController\.php\:109\:\:__construct\(\) has parameter \$rows with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method Maatwebsite\\Excel\\Concerns\\Export@anonymous/app/Http/Controllers/OfferLetterExportController\.php\:123\:\:__construct\(\) has parameter \$rows with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method Maatwebsite\\Excel\\Concerns\\Export@anonymous/app/Http/Controllers/OfferLetterExportController\.php\:186\:\:__construct\(\) has parameter \$rows with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method Maatwebsite\\Excel\\Concerns\\Export@anonymous/app/Http/Controllers/OfferLetterExportController\.php\:99\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method Maatwebsite\\Excel\\Concerns\\Export@anonymous/app/Http/Controllers/OfferLetterExportController\.php\:99\:\:__construct\(\) has parameter \$details with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>\(Expression\)" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>annual_ctc" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Using nullsafe property access "\?\-\>monthly_ctc" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
+			identifier: nullsafe.neverNull
+			count: 1
+			path: app/Http/Controllers/OfferLetterExportController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:create\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:edit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:show\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayoutController\:\:update\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayoutController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Employee\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Employee\>\:\:\$salary\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:approve\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:edit\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\PayrollController\:\:update\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/PayrollController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\SalaryTemplate\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Http/Controllers/SalaryTemplateController.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Http/Controllers/SalaryTemplateController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\SalaryTemplateController\:\:destroy\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/SalaryTemplateController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\SalaryTemplateController\:\:index\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/SalaryTemplateController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\SalaryTemplateController\:\:store\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: app/Http/Controllers/SalaryTemplateController.php
+
+		-
+			message: '#^Method App\\Models\\Attendance\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Attendance.php
+
+		-
+			message: '#^Method App\\Models\\Candidate\:\:client\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Candidate.php
+
+		-
+			message: '#^Method App\\Models\\Candidate\:\:company\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Candidate.php
+
+		-
+			message: '#^Method App\\Models\\Candidate\:\:convertedEmployee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Candidate.php
+
+		-
+			message: '#^Method App\\Models\\Candidate\:\:createdBy\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Candidate.php
+
+		-
+			message: '#^Method App\\Models\\Candidate\:\:documents\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Candidate.php
+
+		-
+			message: '#^Method App\\Models\\CandidateDocument\:\:candidate\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/CandidateDocument.php
+
+		-
+			message: '#^Method App\\Models\\CandidateDocument\:\:company\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/CandidateDocument.php
+
+		-
+			message: '#^Method App\\Models\\CandidateDocument\:\:uploadedBy\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/CandidateDocument.php
+
+		-
+			message: '#^Method App\\Models\\CandidateDocument\:\:verifiedBy\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/CandidateDocument.php
+
+		-
+			message: '#^Method App\\Models\\Client\:\:offerLetters\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Client.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:candidateDocuments\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:candidates\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:clients\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:employees\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:users\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Company\:\:verifiedBy\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Company.php
+
+		-
+			message: '#^Method App\\Models\\Employee\:\:client\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Employee.php
+
+		-
+			message: '#^Method App\\Models\\Employee\:\:convertedCandidates\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Employee.php
+
+		-
+			message: '#^Method App\\Models\\Employee\:\:offerLetters\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Employee.php
+
+		-
+			message: '#^Method App\\Models\\Employee\:\:salaryStructures\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Employee.php
+
+		-
+			message: '#^Method App\\Models\\Employee\:\:user\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Employee.php
+
+		-
+			message: '#^Method App\\Models\\EmployeeSalaryStructure\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/EmployeeSalaryStructure.php
+
+		-
+			message: '#^Method App\\Models\\EmployeeSalaryStructure\:\:offerLetters\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/EmployeeSalaryStructure.php
+
+		-
+			message: '#^Method App\\Models\\EmployeeSalaryStructure\:\:salaryTemplate\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/EmployeeSalaryStructure.php
+
+		-
+			message: '#^Method App\\Models\\OfferLetter\:\:client\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/OfferLetter.php
+
+		-
+			message: '#^Method App\\Models\\OfferLetter\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/OfferLetter.php
+
+		-
+			message: '#^Method App\\Models\\OfferLetter\:\:salaryStructure\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/OfferLetter.php
+
+		-
+			message: '#^Method App\\Models\\Payout\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Payout.php
+
+		-
+			message: '#^Method App\\Models\\Payroll\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/Payroll.php
+
+		-
+			message: '#^Method App\\Models\\PermissionAudit\:\:actor\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/PermissionAudit.php
+
+		-
+			message: '#^Method App\\Models\\PermissionAudit\:\:employee\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/PermissionAudit.php
+
+		-
+			message: '#^Method App\\Models\\PermissionAudit\:\:targetUser\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/PermissionAudit.php
+
+		-
+			message: '#^Method App\\Models\\SalaryTemplate\:\:employeeSalaryStructures\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/SalaryTemplate.php
+
+		-
+			message: '#^Method App\\Models\\User\:\:permissions\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\HasMany does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/User.php
+
+		-
+			message: '#^Method App\\Models\\UserPermission\:\:grantedBy\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/UserPermission.php
+
+		-
+			message: '#^Method App\\Models\\UserPermission\:\:user\(\) return type with generic class Illuminate\\Database\\Eloquent\\Relations\\BelongsTo does not specify its types\: TRelatedModel, TDeclaringModel$#'
+			identifier: missingType.generics
+			count: 1
+			path: app/Models/UserPermission.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Company\|Illuminate\\Database\\Eloquent\\Collection\<int, App\\Models\\Company\>\:\:\$signatory_signature_path\.$#'
+			identifier: property.notFound
+			count: 1
+			path: routes/web.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\User\:\:\$company_id\.$#'
+			identifier: property.notFound
+			count: 1
+			path: routes/web.php
+
+		-
+			message: '#^Parameter \#1 \$boolean of function abort_unless expects bool, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: routes/web.php
