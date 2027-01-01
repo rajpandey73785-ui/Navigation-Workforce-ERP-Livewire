@@ -42,6 +42,11 @@ class ClientController extends Controller
             'gst_number' => 'nullable|string|max:20',
         ]);
 
+        $companyId = $request->user()?->companyId() ?? $request->user()?->company_id;
+        if ($companyId) {
+            $validated['company_id'] = $companyId;
+        }
+
         Client::create($validated);
 
         return redirect()->route('clients.index')
