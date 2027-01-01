@@ -29,6 +29,18 @@ class EmployeeController extends Controller
         return view('employees.index', compact('employees', 'clients'));
     }
 
+    public function create()
+    {
+        $companyId = auth()->user()?->company_id;
+        abort_if(! $companyId, 403, 'Your account is not linked to a company.');
+
+        $clients = Client::where('company_id', $companyId)
+            ->orderBy('company_name')
+            ->get();
+
+        return view('employees.create', compact('clients'));
+    }
+
     public function store(Request $request)
     {
         $companyId = auth()->user()?->company_id;

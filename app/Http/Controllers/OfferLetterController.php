@@ -64,6 +64,35 @@ class OfferLetterController extends Controller
         ));
     }
 
+    public function create()
+    {
+        $companyId = $this->currentCompanyId();
+
+        $employees = Employee::where('company_id', $companyId)
+            ->orderBy('name')
+            ->get();
+
+        $clients = Client::where('company_id', $companyId)
+            ->orderBy('company_name')
+            ->get();
+
+        if (view()->exists('offer-letters.create')) {
+            return view('offer-letters.create', compact('employees', 'clients'));
+        }
+
+        $letters = OfferLetter::where('company_id', $companyId)
+            ->with(['employee', 'client', 'salaryStructure'])
+            ->latest()
+            ->paginate(20);
+
+        return view('offer-letters.index', [
+            'letters' => $letters,
+            'employees' => $employees,
+            'clients' => $clients,
+            'openCreateModal' => true,
+        ]);
+    }
+
     public function salaryStructures(Employee $employee)
     {
         $companyId = $this->currentCompanyId();

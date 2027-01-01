@@ -202,6 +202,9 @@ Route::middleware(['auth', 'verified', 'active'])->group(function () {
     Route::get('/offer-letters', [OfferLetterController::class, 'index'])
         ->middleware('permission:offer_letters,view')
         ->name('offer-letters.index');
+    Route::get('/offer-letters/create', [OfferLetterController::class, 'create'])
+        ->middleware('permission:offer_letters,add')
+        ->name('offer-letters.create');
 
     Route::post('/offer-letters', [OfferLetterController::class, 'store'])
         ->middleware('permission:offer_letters,add')
