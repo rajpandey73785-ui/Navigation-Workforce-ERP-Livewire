@@ -106,7 +106,7 @@
                         <label class="block text-xs font-medium mb-1">Client *</label>
                         <select wire:model="client_id" class="w-full rounded-lg border border-zinc-300 px-3 py-2 dark:border-zinc-700 dark:bg-zinc-800">
                             <option value="">Select client...</option>
-                            @foreach ($clients as $cl) <option value="{{ $cl->id }}">{{ $cl->name }}</option> @endforeach
+                            @foreach ($clients as $cl) <option value="{{ $cl->id }}">{{ $cl->company_name ?? $cl->name }}</option> @endforeach
                         </select>
                         @error('client_id') <p class="text-xs text-rose-600 mt-1">{{ $message }}</p> @enderror
                     </div>
