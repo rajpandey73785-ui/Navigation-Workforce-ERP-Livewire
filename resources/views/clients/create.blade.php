@@ -21,12 +21,12 @@
     <form method="POST" action="{{ route('clients.store') }}">
         @csrf
         <div class="grid">
-            <div><label>Company Name *</label><input name="name" value="{{ old('name') }}" required></div>
-            <div><label>Contact Person</label><input name="contact_person" value="{{ old('contact_person') }}"></div>
-            <div><label>Phone</label><input name="phone" value="{{ old('phone') }}"></div>
+            <div><label>Company Name *</label><input name="company_name" value="{{ old('company_name') }}" required></div>
+            <div><label>Contact Person *</label><input name="contact_person" value="{{ old('contact_person') }}" required></div>
+            <div><label>Phone</label><input name="mobile" value="{{ old('mobile') }}" required></div>
             <div><label>Email</label><input type="email" name="email" value="{{ old('email') }}"></div>
-            <div><label>City</label><input name="city" value="{{ old('city') }}"></div>
-            <div><label>GSTIN</label><input name="gstin" value="{{ old('gstin') }}"></div>
+            <div><label>City</label><input name="address" value="{{ old('address') }}"></div>
+            <div><label>GSTIN</label><input name="gst_number" value="{{ old('gst_number') }}"></div>
             <div><label>Status *</label><select name="status"><option value="active">Active</option><option value="inactive">Inactive</option></select></div>
         </div>
         <button type="submit" class="btn">Save Client</button>
