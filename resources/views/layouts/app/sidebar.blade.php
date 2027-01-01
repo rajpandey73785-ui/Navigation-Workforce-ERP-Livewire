@@ -31,14 +31,29 @@
                             {{ __('Client Management') }}
                         </flux:sidebar.item>
                     @endif
+                    @if (Route::has('contracts.index'))
+                        <flux:sidebar.item icon="document-check" :href="route('contracts.index')" :current="request()->routeIs('contracts.*')" wire:navigate>
+                            {{ __('Contracts & POs') }}
+                        </flux:sidebar.item>
+                    @endif
                     @if (Route::has('employees.index'))
                         <flux:sidebar.item icon="users" :href="route('employees.index')" :current="request()->routeIs('employees.*')" wire:navigate>
                             {{ __('Employees') }}
                         </flux:sidebar.item>
                     @endif
+                    @if (Route::has('onboarding.checklists'))
+                        <flux:sidebar.item icon="clipboard-document-check" :href="route('onboarding.checklists')" :current="request()->routeIs('onboarding.*')" wire:navigate>
+                            {{ __('Onboarding Checklists') }}
+                        </flux:sidebar.item>
+                    @endif
                     @if (Route::has('offer-letters.index'))
                         <flux:sidebar.item icon="document-text" :href="route('offer-letters.index')" :current="request()->routeIs('offer-letters.*')" wire:navigate>
                             {{ __('Offer Letters') }}
+                        </flux:sidebar.item>
+                    @endif
+                    @if (Route::has('offers.approvals'))
+                        <flux:sidebar.item icon="check-badge" :href="route('offers.approvals')" :current="request()->routeIs('offers.*')" wire:navigate>
+                            {{ __('Offer Approvals') }}
                         </flux:sidebar.item>
                     @endif
                 </flux:sidebar.group>
@@ -54,7 +69,11 @@
                             {{ __('Payroll') }}
                         </flux:sidebar.item>
                     @endif
-                    @if (Route::has('invoices.index'))
+                    @if (Route::has('billing.console'))
+                        <flux:sidebar.item icon="receipt-percent" :href="route('billing.console')" :current="request()->routeIs('billing.*')" wire:navigate>
+                            {{ __('Billing & Invoicing') }}
+                        </flux:sidebar.item>
+                    @elseif (Route::has('invoices.index'))
                         <flux:sidebar.item icon="receipt-percent" :href="route('invoices.index')" :current="request()->routeIs('invoices.*')" wire:navigate>
                             {{ __('Billing & Invoicing') }}
                         </flux:sidebar.item>
