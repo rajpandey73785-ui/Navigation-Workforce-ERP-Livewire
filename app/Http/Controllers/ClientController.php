@@ -26,6 +26,11 @@ class ClientController extends Controller
         return view('clients.index', compact('clients'));
     }
 
+    public function create()
+    {
+        return view('clients.create');
+    }
+
     public function store(Request $request)
     {
         $validated = $request->validate([
