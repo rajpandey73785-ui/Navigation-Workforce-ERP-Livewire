@@ -9,6 +9,7 @@ use App\Models\EmployeeSalaryStructure;
 use App\Models\OfferLetter;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Carbon\Carbon;
+use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
@@ -19,7 +20,7 @@ class OfferLetterController extends Controller
 {
     private function currentCompanyId(): int
     {
-        $companyId = auth()->user()?->company_id;
+        $companyId = auth()->user()?->companyId();
 
         abort_if(
             ! $companyId,
@@ -64,7 +65,7 @@ class OfferLetterController extends Controller
         ));
     }
 
-    public function create()
+    public function create(): View
     {
         $companyId = $this->currentCompanyId();
 
@@ -76,21 +77,7 @@ class OfferLetterController extends Controller
             ->orderBy('company_name')
             ->get();
 
-        if (view()->exists('offer-letters.create')) {
-            return view('offer-letters.create', compact('employees', 'clients'));
-        }
-
-        $letters = OfferLetter::where('company_id', $companyId)
-            ->with(['employee', 'client', 'salaryStructure'])
-            ->latest()
-            ->paginate(20);
-
-        return view('offer-letters.index', [
-            'letters' => $letters,
-            'employees' => $employees,
-            'clients' => $clients,
-            'openCreateModal' => true,
-        ]);
+        return view('offer-letters.create', compact('employees', 'clients'));
     }
 
     public function salaryStructures(Employee $employee)

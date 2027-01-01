@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Client;
 use App\Models\Employee;
+use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 
@@ -29,9 +30,9 @@ class EmployeeController extends Controller
         return view('employees.index', compact('employees', 'clients'));
     }
 
-    public function create()
+    public function create(): View
     {
-        $companyId = auth()->user()?->company_id;
+        $companyId = auth()->user()?->companyId();
         abort_if(! $companyId, 403, 'Your account is not linked to a company.');
 
         $clients = Client::where('company_id', $companyId)
@@ -43,7 +44,7 @@ class EmployeeController extends Controller
 
     public function store(Request $request)
     {
-        $companyId = auth()->user()?->company_id;
+        $companyId = auth()->user()?->companyId();
         abort_if(! $companyId, 403, 'Your account is not linked to a company.');
 
         $validated = $request->validate([
