@@ -181,8 +181,8 @@ class ContractManager extends Component
 
         $clients = Client::query()
             ->where('company_id', $companyId)
-            ->orderBy('name')
-            ->get(['id', 'name']);
+            ->orderBy('company_name')
+            ->get(['id', 'company_name']);
 
         return view('livewire.clients.contract-manager', [
             'contracts' => $contracts,
